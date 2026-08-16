@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prajwal Business & Trading Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0') no-repeat center center/cover;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: rgba(255, 255, 255, 0.92);
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 10px;
+        }
+        h1, h2 {
+            color: #222;
+        }
+        ul li { padding: 5px 0; }
+        .footer {
+            background: rgba(0, 0, 0, 0.85);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Prajwal's Business & Trading Website</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+    <h2>Home</h2>
+    <p>Welcome! I am <strong>Prajwal</strong>. This is my official business and trading website where I share my work, services, and contact details. My goal is to grow in the business world and help others through trading knowledge and support.</p>
+</div>
+
+<div class="container" id="about">
+    <h2>About Me</h2>
+    <p>Hello! My name is <strong>Prajwal</strong>. I am involved in <strong>business and trading</strong>. I’m passionate about learning market trends, building new ideas, and expanding business opportunities. My focus is on growth, discipline, and long‑term success. I always believe in smart work and consistency.</p>
+    <p>I manage trading activities, explore new business models, and connect with people who want to learn or grow in the business field. My aim is to create a strong presence and provide value to everyone I work with.</p>
+</div>
+
+<div class="container" id="services">
+    <h2>Services</h2>
+    <ul>
+        <li>Business Support & Guidance</li>
+        <li>Trading Basics Support</li>
+        <li>Website & Portfolio Setup</li>
+        <li>Personal Branding Assistance</li>
+    </ul>
+</div>
+
+<div class="container" id="contact">
+    <h2>Contact</h2>
+    <p><strong>Instagram:</strong> guts_0777</p>
+    <p><strong>Phone:</strong> 7996373979</p>
+    <p><strong>Email:</strong> godisback@gamil.com</p>
+</div>
+
+<div class="footer">
+    <p>© 2025 Prajwal | Business & Trading</p>
+</div>
+
+</body>
+</html>
